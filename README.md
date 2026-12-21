@@ -4,16 +4,24 @@ I'm learning to build and run office networks and servers, one project at a time
 
 **[See it as a clickable network diagram](https://odeyshus.github.io)**
 
-<a href="https://odeyshus.github.io"><img src="network.svg" width="480" alt="Network diagram: a head office with a Linux server, monitoring, backups and the memo bot, joined to a branch office by a VPN link"></a>
+<a href="https://odeyshus.github.io"><img src="https://odeyshus.github.io/network.svg" width="480" alt="Network diagram of my projects. Dashed boxes are planned, outlined ones are in progress, solid yellow ones are finished."></a>
 
-| Project | What it shows | Status |
-| --- | --- | --- |
-| linux-server-baseline | Setting up and locking down a Linux server with a script | Planned, up next |
-| office-network-lab | VLANs, routing and firewall rules across two offices | Planned |
-| branch-vpn | A secure WireGuard link between two sites | Planned |
-| monitoring-stack | Prometheus and Grafana, with alerts when a server goes down | Planned |
-| backup-and-restore | Automatic backups, proven with a timed restore | Planned |
-| memo-bot | A Telegram bot for drafting and signing office memos, built with AI assistance | Built, not live yet |
+Dashed boxes are planned, outlined ones are in progress, and solid yellow ones are finished and tested. The diagram updates itself.
+
+## Systems administration
+
+1. **Linux server baseline:** a script that sets up and locks down a fresh server
+2. **DNS and DHCP server:** gives every machine an address and a name
+3. **Central staff login:** one account per person across every server
+4. **Monitoring and logs:** dashboards, and an alert when something breaks
+5. **Backup and restore:** automatic backups, proven with a timed restore
+6. **Rebuild everything with Ansible:** the whole setup written as code
+
+## Networking and automation
+
+- **Office network lab:** separate staff, guest and server networks
+- **Branch office VPN:** an encrypted link between two offices
+- **Office memo bot:** a Telegram bot for drafting and signing memos, built with AI assistance
 
 Each project will say what broke and how I fixed it, not just what worked.
 

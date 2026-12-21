@@ -4,18 +4,7 @@ I'm learning to build and run office networks and servers, one project at a time
 
 **[See it as a clickable network diagram](https://odeyshus.github.io)**
 
-```mermaid
-flowchart TD
-    I((Internet)) --- F1[Head office firewall]
-    I --- F2[Branch firewall]
-    F1 <-. branch-vpn .-> F2
-    F1 --- N[office-network-lab]
-    F2 --- P[Branch staff PCs]
-    N --- L[linux-server-baseline]
-    N --- M[monitoring-stack]
-    N --- B[backup-and-restore]
-    N --- T[memo-bot]
-```
+<a href="https://odeyshus.github.io"><img src="network.svg" width="480" alt="Network diagram: a head office with a Linux server, monitoring, backups and the memo bot, joined to a branch office by a VPN link"></a>
 
 | Project | What it shows | Status |
 | --- | --- | --- |

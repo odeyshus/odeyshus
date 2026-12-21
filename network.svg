@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-20 -34 640 684" width="640" height="684">
+<style>text{fill:#171614;text-anchor:middle;font:600 20px "Segoe UI",system-ui,sans-serif}
+.site rect{fill:#f2bd00}.site text{text-anchor:start}
+.cable path{fill:none;stroke:#171614;stroke-width:5;stroke-linejoin:round}
+.tunnel{fill:none;stroke:#c4161c;stroke-width:6;stroke-dasharray:12 7}
+.cloud,.fixed rect{fill:#171614}.plain,.fixed text{fill:#fff}
+.box rect{fill:#fff;stroke:#171614;stroke-width:3}</style>
+<rect x="-20" y="-34" width="640" height="684" rx="16" fill="#ffd21f"/>
+      <g class="site">
+        <rect x="10" y="118" width="370" height="512" rx="14"/>
+        <rect x="420" y="118" width="170" height="512" rx="14"/>
+        <text x="28" y="614">Head office</text>
+        <text x="438" y="614">Branch</text>
+      </g>
+
+      <g class="cable">
+        <path d="M285 78 V96 H195 V170"/>
+        <path d="M315 78 V96 H505 V170"/>
+        <path d="M195 222 V300"/>
+        <path d="M505 222 V300"/>
+        <path d="M505 352 V430"/>
+        <path d="M195 352 V552 M150 442 H240 M150 552 H240"/>
+      </g>
+      <path class="tunnel" d="M260 196 H440"/>
+
+      <path class="cloud" d="M222 82 a26 26 0 0 1 4-51 a42 42 0 0 1 78-12 a34 34 0 0 1 58 16 a24 24 0 0 1 12 47 z"/>
+      <text class="plain" x="300" y="64">Internet</text>
+
+      <g class="fixed">
+        <rect x="130" y="170" width="130" height="52" rx="6"/><text x="195" y="202">Firewall</text>
+        <rect x="440" y="170" width="130" height="52" rx="6"/><text x="505" y="202">Firewall</text>
+        <rect x="440" y="300" width="130" height="52" rx="6"/><text x="505" y="332">Switch</text>
+        <rect x="440" y="430" width="130" height="52" rx="6"/><text x="505" y="462">Staff PCs</text>
+      </g>
+
+      <g class="box"><rect x="110" y="300" width="170" height="52" rx="6"/><text x="195" y="332">Office network</text></g>
+      <g class="box"><rect x="352" y="238" width="96" height="46" rx="23"/><path class="tunnel" d="M400 196 V238"/><text x="400" y="267">VPN link</text></g>
+      <g class="box"><rect x="26" y="412" width="146" height="60" rx="6"/><text x="99" y="448">Linux server</text></g>
+      <g class="box"><rect x="218" y="412" width="146" height="60" rx="6"/><text x="291" y="448">Monitoring</text></g>
+      <g class="box"><rect x="26" y="522" width="146" height="60" rx="6"/><text x="99" y="558">Backups</text></g>
+      <g class="box"><rect x="218" y="522" width="146" height="60" rx="6"/><text x="291" y="558">Memo bot</text></g>
+    </svg>

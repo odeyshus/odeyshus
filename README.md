@@ -13,11 +13,10 @@ I'm learning to build and run office networks and servers, one project at a time
 - **Backup and restore:** automatic backups, proven with a timed restore
 - **Server rebuild with Ansible:** a web server written as code, wiped and rebuilt from nothing
 
-## Networking and automation
+## Networking
 
 - **Office network lab:** separate staff, guest and server networks
 - **Branch office VPN:** an encrypted link between two offices
-- **Office memo bot:** a Telegram bot for drafting and signing memos, built with AI assistance
 
 ## Small tools
 

@@ -22,6 +22,6 @@ I'm learning to build and run office networks and servers, one project at a time
 
 - **[Certificate expiry checker](https://github.com/odeyshus/cert-expiry-checker):** warns before a website's security certificate expires. Finished and tested, [version 1.0.0](https://github.com/odeyshus/cert-expiry-checker/releases/tag/v1.0.0). It runs every morning with Windows Task Scheduler.
 
-Each project will say what broke and how I fixed it, not just what worked.
+Each project records what broke and how I fixed it.
 
 **Earlier data work:** [SQL database project](https://github.com/odeyshus/sql-first-setup) and [BrightCart profitability analysis](https://github.com/odeyshus/brightcart-profitability-roas-portfolio)

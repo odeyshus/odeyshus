@@ -1,27 +1,22 @@
 # Systems administration and network engineering
 
-I'm learning to build and run office networks and servers, one project at a time. Each project stands on its own and solves one real problem.
+I build small, tested tools and labs for running servers and office networks. Each project solves one real problem and records what broke and how I fixed it.
 
-**[See every project and its status](https://odeyshus.github.io)**
+**[Portfolio](https://odeyshus.github.io)**, updated automatically every morning
 
-## Systems administration
+## Featured projects
 
-- **Linux server baseline:** a script that sets up and locks down a fresh server
-- **DNS and DHCP server:** gives every machine an address and a name
-- **Central staff login:** one account per person across every server
-- **Monitoring and logs:** dashboards, and an alert when something breaks
-- **Backup and restore:** automatic backups, proven with a timed restore
-- **Server rebuild with Ansible:** a web server written as code, wiped and rebuilt from nothing
+| Project | What it does | Built with | Status |
+| --- | --- | --- | --- |
+| **[Certificate expiry checker](https://github.com/odeyshus/cert-expiry-checker)** | Warns before a website's security certificate expires, and runs by itself every day | Python, Task Scheduler | [v1.0.0 released](https://github.com/odeyshus/cert-expiry-checker/releases/tag/v1.0.0) |
+| **[Linux server baseline](https://github.com/odeyshus/linux-server-baseline)** | Checks a fresh Ubuntu server against nine security basics; the setup script comes next | Bash, SSH | In progress |
+| **[Parks and Recreation database](https://github.com/odeyshus/sql-first-setup)** | A sample MySQL database with build scripts, queries and written reports | MySQL | Complete |
+| **[BrightCart profitability](https://github.com/odeyshus/brightcart-profitability-roas-portfolio)** | Profit, returns and ad spend analysis across 2,000 orders | Python | Complete |
 
-## Networking
+## Tools I've used in these projects
 
-- **Office network lab:** separate staff, guest and server networks
-- **Branch office VPN:** an encrypted link between two offices
+Python · Bash · PowerShell · MySQL · Git · GitHub Actions · Ubuntu · Windows Task Scheduler
 
-## Small tools
+## What's next
 
-- **[Certificate expiry checker](https://github.com/odeyshus/cert-expiry-checker):** warns before a website's security certificate expires. Finished and tested, [version 1.0.0](https://github.com/odeyshus/cert-expiry-checker/releases/tag/v1.0.0). It runs every morning with Windows Task Scheduler.
-
-Each project records what broke and how I fixed it.
-
-**Earlier data work:** [SQL database project](https://github.com/odeyshus/sql-first-setup) and [BrightCart profitability analysis](https://github.com/odeyshus/brightcart-profitability-roas-portfolio)
+DNS and DHCP, central login, monitoring, backup and restore, Ansible, VLANs and WireGuard. The [portfolio](https://odeyshus.github.io) shows the plan and current status of each one.

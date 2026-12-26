@@ -9,6 +9,7 @@ I build small, tested tools and labs for running servers and office networks. Ea
 | Project | What it does | Built with | Status |
 | --- | --- | --- | --- |
 | **[Certificate expiry checker](https://github.com/odeyshus/cert-expiry-checker)** | Warns before a website's security certificate expires, and runs by itself every day | Python, Task Scheduler | [v1.0.0 released](https://github.com/odeyshus/cert-expiry-checker/releases/tag/v1.0.0) |
+| **[PC health report](https://github.com/odeyshus/pc-health-report)** | Checks a Windows 11 PC's disk space, memory, security and event log, and marks each fine, warning or problem | PowerShell, Task Scheduler | [v1.0.0 released](https://github.com/odeyshus/pc-health-report/releases/tag/v1.0.0) |
 | **[Linux server baseline](https://github.com/odeyshus/linux-server-baseline)** | Checks a fresh Ubuntu server against nine security basics; the setup script comes next | Bash, SSH | In progress |
 | **[Parks and Recreation database](https://github.com/odeyshus/sql-first-setup)** | A sample MySQL database with build scripts, queries and written reports | MySQL | Complete |
 | **[BrightCart profitability](https://github.com/odeyshus/brightcart-profitability-roas-portfolio)** | Profit, returns and ad spend analysis across 2,000 orders | Python | Complete |

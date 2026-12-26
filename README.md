@@ -1,3 +1,5 @@
+<img src="wink.gif" alt="Profile picture winking" width="180">
+
 # Systems administration and network engineering
 
 I build small, tested tools and labs for running servers and office networks. Each project solves one real problem and records what broke and how I fixed it.

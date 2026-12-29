@@ -14,6 +14,7 @@ Away from the keyboard, I love good music and support Manchester United. I'm ope
 
 ## 🔨 What I've Built
 
+- **[Slipdays](https://github.com/odeyshus/slipdays)**: a Gantt chart for React apps, free and paid. The paid version moves every waiting task when one runs late
 - **[Certificate expiry checker](https://github.com/odeyshus/cert-expiry-checker)**: tells you a website's certificate is about to expire before your visitors find out
 - **[PC health report](https://github.com/odeyshus/pc-health-report)**: one command that says if a Windows 11 PC is fine or heading for trouble
 - **[Parks and Recreation database](https://github.com/odeyshus/sql-first-setup)**: a made-up parks department, built and queried in MySQL

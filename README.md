@@ -4,9 +4,9 @@
 
 ## 👋🏽 About Me
 
-I'm Emmanuel, a systems administrator in training from Abuja, Nigeria. I pick one real problem, build the fix, try to break it, then write down what happened.
+I'm Emmanuel, an engineer from Abuja, Nigeria. I build tools that keep servers and Windows PCs running. I pick one real problem, build the fix, try to break it, then write down what happened.
 
-I started with data: SQL, Python and an internship at Codveda. Now I'm learning to look after servers and networks, one project at a time.
+My background is mechatronics engineering and data, so I test things properly and let the results talk.
 
 Away from the keyboard, I love good music and support Manchester United. I'm open to work, and happy to travel for it.
 
@@ -35,7 +35,7 @@ Away from the keyboard, I love good music and support Manchester United. I'm ope
 - Git & GitHub
 - GitHub Actions
 
-**Learning next**
+**Building next**
 - DNS and DHCP
 - Monitoring, backup and restore
 - Ansible, VLANs and WireGuard
@@ -49,7 +49,7 @@ I built a model that predicts which telecom customers will leave, and cleaned 49
 
 ## 🎓 Education
 
-**Mechatronics Engineering**<br>
+**Bachelor's degree in Mechatronics Engineering**<br>
 *Bells University of Technology, Ogun State, Nigeria* | 2020 - 2025
 
 ## 🔗 Connect With Me
@@ -59,4 +59,4 @@ I built a model that predicts which telecom customers will leave, and cleaned 49
 
 ## 💬 Let's Talk
 
-Hiring, stuck on a server, or learning the same things as me? Message me on LinkedIn, or open an issue on any of my projects and say hi.
+Hiring, or stuck on a server? Message me on LinkedIn, or open an issue on any of my projects and say hi.

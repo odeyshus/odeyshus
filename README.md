@@ -1,25 +1,62 @@
-<img src="wink.gif" alt="Profile picture winking" width="180">
+# EMMANUEL ODEY
 
-# Systems administration and network engineering
+<img src="wink.gif" alt="Emmanuel winking" width="180">
 
-I build small, tested tools and labs for running servers and office networks. Each project solves one real problem and records what broke and how I fixed it.
+## 👋🏽 About Me
 
-**[Portfolio](https://odeyshus.github.io)**, updated automatically every morning
+I'm Emmanuel, a systems administrator in training from Abuja, Nigeria. I pick one real problem, build the fix, try to break it, then write down what happened.
 
-## Featured projects
+I started with data: SQL, Python and an internship at Codveda. Now I'm learning to look after servers and networks, one project at a time.
 
-| Project | What it does | Built with | Status |
-| --- | --- | --- | --- |
-| **[Certificate expiry checker](https://github.com/odeyshus/cert-expiry-checker)** | Warns before a website's security certificate expires, and runs by itself every day | Python, Task Scheduler | [v1.0.0 released](https://github.com/odeyshus/cert-expiry-checker/releases/tag/v1.0.0) |
-| **[PC health report](https://github.com/odeyshus/pc-health-report)** | Checks a Windows 11 PC's disk space, memory, security and event log, and marks each fine, warning or problem | PowerShell, Task Scheduler | [v1.0.0 released](https://github.com/odeyshus/pc-health-report/releases/tag/v1.0.0) |
-| **[Linux server baseline](https://github.com/odeyshus/linux-server-baseline)** | Checks a fresh Ubuntu server against nine security basics; the setup script comes next | Bash, SSH | In progress |
-| **[Parks and Recreation database](https://github.com/odeyshus/sql-first-setup)** | A sample MySQL database with build scripts, queries and written reports | MySQL | Complete |
-| **[BrightCart profitability](https://github.com/odeyshus/brightcart-profitability-roas-portfolio)** | Profit, returns and ad spend analysis across 2,000 orders | Python | Complete |
+Away from the keyboard, I love good music and support Manchester United. I'm open to work, and happy to travel for it.
 
-## Tools I've used in these projects
+📍 Abuja, Nigeria | 🌐 [odeyshus.github.io](https://odeyshus.github.io)
 
-Python · Bash · PowerShell · MySQL · Git · GitHub Actions · Ubuntu · Windows Task Scheduler
+## 🔨 What I've Built
 
-## What's next
+- **[Certificate expiry checker](https://github.com/odeyshus/cert-expiry-checker)**: tells you a website's certificate is about to expire before your visitors find out
+- **[PC health report](https://github.com/odeyshus/pc-health-report)**: one command that says if a Windows 11 PC is fine or heading for trouble
+- **[Parks and Recreation database](https://github.com/odeyshus/sql-first-setup)**: a made-up parks department, built and queried in MySQL
+- **[BrightCart analysis](https://github.com/odeyshus/brightcart-profitability-roas-portfolio)**: which products and adverts make money, across 2,000 orders
 
-DNS and DHCP, central login, monitoring, backup and restore, Ansible, VLANs and WireGuard. The [portfolio](https://odeyshus.github.io) shows the plan and current status of each one.
+**On my desk now:** [Linux server baseline](https://github.com/odeyshus/linux-server-baseline), a script that secures a fresh Ubuntu server. Test results are due on 1 January 2027, including what broke.
+
+## 💻 Technical Skills
+
+**Systems**
+- Ubuntu Linux (Bash, SSH)
+- Windows 11 (PowerShell, Task Scheduler)
+
+**Data**
+- Python (pandas)
+- MySQL
+
+**Tools**
+- Git & GitHub
+- GitHub Actions
+
+**Learning next**
+- DNS and DHCP
+- Monitoring, backup and restore
+- Ansible, VLANs and WireGuard
+
+## 💼 Experience
+
+**Data Analysis Intern**<br>
+*Codveda Technologies* | March to April 2026
+
+I built a model that predicts which telecom customers will leave, and cleaned 497,472 stock price records. [See the work](https://github.com/odeyshus/codveda-data-science-internship)
+
+## 🎓 Education
+
+**Mechatronics Engineering**<br>
+*Bells University of Technology, Ogun State, Nigeria* | 2020 - 2025
+
+## 🔗 Connect With Me
+
+- LinkedIn: [emmanuelodey1975](https://www.linkedin.com/in/emmanuelodey1975)
+- Portfolio: [odeyshus.github.io](https://odeyshus.github.io)
+
+## 💬 Let's Talk
+
+Hiring, stuck on a server, or learning the same things as me? Message me on LinkedIn, or open an issue on any of my projects and say hi.
